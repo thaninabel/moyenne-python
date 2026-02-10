@@ -1,0 +1,1 @@
+# Pas de dépendances externes pour moyenne.py
